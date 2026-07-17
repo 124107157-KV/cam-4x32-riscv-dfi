@@ -1,0 +1,9 @@
+# Simulation build artifacts
+sim/*.vvp
+sim/*.vcd
+*.vcd
+*.vvp
+
+# Editor/OS cruft
+.DS_Store
+*.swp
